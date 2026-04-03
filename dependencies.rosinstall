@@ -1,4 +1,4 @@
 - git:
     local-name: external/catkin_simple
-    uri: git@github.com:catkin/catkin_simple.git
+    uri: https://github.com/catkin/catkin_simple
     version: 0e62848

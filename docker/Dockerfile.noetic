@@ -32,10 +32,6 @@ WORKDIR /tc_ws
 COPY docker/scripts/init_catkin.sh /scripts/
 RUN /scripts/init_catkin.sh
 
-COPY docker/scripts/inject_rosinstall_credentials.sh /scripts/
-ARG GITHUB_TOKEN
-RUN /scripts/inject_rosinstall_credentials.sh "$GITHUB_TOKEN" /tc_ws/src/Tesla_core/dependencies.rosinstall
-
 WORKDIR /tc_ws/src
 RUN wstool init && \
         wstool merge Tesla_core/dependencies.rosinstall && \
